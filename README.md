@@ -28,3 +28,5 @@ A collection of Wordle-like web games
 - [**Murdle**](https://murdle.com/): A game that challenges you to guess the murderer in a murder mystery story.
 
 Enjoy playing!
+
+- [**WordJump**](https://wordjump.fun/): A free daily word ladder game where you change one letter at a time to climb from a start word to a target word.
